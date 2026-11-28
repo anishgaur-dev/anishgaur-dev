@@ -32,4 +32,5 @@ Looking for opportunities as a Python Developer, Software Developer, or Full Sta
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/anishgaur-dev
+- Linkedin: https://www.linkedin.com/in/anishgaur-dev/
 - Email: anishghost50@gmail.com
