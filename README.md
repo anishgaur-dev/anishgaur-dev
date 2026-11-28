@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Anish Gaur 👋
 
-<!--
-**anishgaur-dev/anishgaur-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm passionate about building practical software applications, web development, Python programming, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+- **Languages:** Python, Java, SQL
+- **Web Development:** HTML, CSS, JavaScript, Django
+- **Tools:** Git, GitHub, VS Code
+- **Database:** SQLite, MySQL
+- **Other:** Streamlit, Automation, AI-based applications
+
+## 🚀 Projects
+
+### 🎯 AI Job Hunter
+An intelligent job search and application tracking platform built with Python and Streamlit.
+
+- Resume skill extraction
+- Job matching and ranking
+- Eligibility checking
+- Job alerts
+- Application tracking
+
+[View Project](https://github.com/anishgaur-dev/AI-Job-Hunter)
+
+## 🎯 Career Goal
+
+Looking for opportunities as a Python Developer, Software Developer, or Full Stack Developer where I can learn and contribute.
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/anishgaur-dev
+- Email: anishghost50@gmail.com
